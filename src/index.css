@@ -1,0 +1,49 @@
+.home-hero {
+  max-width: 1140px;
+  min-height: 60vh;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+.home-hero-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.home-hero-copy {
+  flex: 1;
+  text-align: left;
+}
+
+.home-hero-image {
+  flex: 0 0 40%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.home-hero-image img {
+  width: 280px;
+  max-width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: 0 0.5rem 1rem rgb(0 0 0 / 15%);
+}
+
+@media (max-width: 767.98px) {
+  .home-hero-content {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+  }
+
+  .home-hero-copy {
+    text-align: center;
+  }
+
+  .home-hero-image {
+    justify-content: center;
+  }
+}
